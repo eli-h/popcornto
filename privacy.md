@@ -1,6 +1,6 @@
 # PopcornTO Privacy Policy
 
-_Last updated: October 11, 2026_
+_Last updated: December 30, 2026_
 
 PopcornTO shows showtimes for Toronto's independent cinemas. It's built to work without knowing anything about you.
 
@@ -22,16 +22,17 @@ These are saved only on your device, and are removed if you delete the app:
 
 To show you what's playing, PopcornTO loads information from these services. Like any website you visit, they receive your device's internet address and the request, and their own privacy policies apply:
 
-- **The cinemas' websites** (the Fox Theatre, the Paradise Theatre, the Revue Cinema, and Imagine Cinemas), for showtimes, film details, and posters. When you buy tickets, you do so on the cinema's own site, not in PopcornTO.
-- **The Movie Database (TMDB)**, for cast and crew, and for the film and people search when creating an alert. The film titles and names being looked up are sent to TMDB. [TMDB's privacy policy](https://www.themoviedb.org/privacy-policy)
-- **YouTube**, only when you play a trailer. [Google's privacy policy](https://policies.google.com/privacy)
+- **The cinemas' websites** (the Fox Theatre, the Paradise Theatre, the Revue Cinema, and Imagine Cinemas), for showtimes, film details, and posters. When you buy tickets, you do so on the cinema's own site, not in PopcornTO. Some links to their sites include a tag that says the visit came from PopcornTO, and nothing about you.
+- **The Movie Database (TMDB)**, for cast and crew and their photos, and for the film and people search when creating an alert. The film titles and names being looked up are sent to TMDB. [TMDB's privacy policy](https://www.themoviedb.org/privacy-policy)
+- **YouTube**, when a film's page has a trailer: its preview image loads with the page. Tapping it opens the trailer in the YouTube app or your browser, outside PopcornTO. [Google's privacy policy](https://policies.google.com/privacy)
 - **Apple Maps**, for the map on a theatre's page and for directions.
+- **Instagram**, only when you choose Share to Instagram Story: PopcornTO makes an image of the film's poster and showing, and opens Instagram with it, where you decide whether to post it. Nothing else is sent. [Instagram's privacy policy](https://privacycenter.instagram.com/policy)
 
 ## Permissions
 
 - **Notifications**: only for the reminders and film alerts you set up. You can turn them off in Settings at any time.
 - **Calendar**: when you add a showing to your calendar, iOS shows its own event screen and you choose whether to save it. PopcornTO can't read your calendar.
-- **Background App Refresh**: lets PopcornTO check for new showtimes early each morning, so your widgets and alerts are up to date.
+- **Background App Refresh**: lets PopcornTO load the cinemas' showtimes early each morning, and check today's showings again about every two hours during the day, when iOS allows, so your widgets, reminders, and alerts are up to date.
 
 PopcornTO doesn't use your location, contacts, photos, or camera.
 

@@ -7,7 +7,7 @@ Something not working, a showtime that looks wrong, or a cinema you'd like added
 ## Common questions
 
 **A showing is missing, or a time looks wrong.**
-PopcornTO reads each cinema's own website, usually first thing each morning. Pull down on the list to load the latest. If the cinema's site has changed, it may take a little while for PopcornTO to catch up; please let us know.
+PopcornTO reads each cinema's own website, usually first thing each morning, and checks today's showings again during the day. Pull down on the list to load the latest. If the cinema's site has changed, it may take a little while for PopcornTO to catch up; please let us know.
 
 **How do I buy tickets?**
 Tap a showing, then **Buy Tickets**. You'll buy them on the cinema's own website.
